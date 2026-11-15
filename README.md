@@ -87,6 +87,12 @@ Les nommer de manière séquentielle (`01.png`, `02.png`, etc.) et les lister da
 
 > Le texte alternatif (`alt`) décrit ce que l’on voit sur l’image, pour les personnes qui ne la voient pas (lecteurs d’écran) et pour les moteurs de recherche : éviter « Titre 1 », « Titre 2 »…
 
+## Validation du front matter
+
+Le front matter des pages est validé par les schémas du dossier [`schemas/`](schemas/) (un fichier par section, `_all.yml` pour toutes les pages), qui décrivent aussi chaque variable (`label`, `description`). Une page invalide fait échouer le build (`pages.validation: strict` dans `cecil.yml`).
+
+Voir la [documentation de Cecil](https://cecil.app/documentation/configuration/pages/#pages-schema).
+
 ## Traduire une page en anglais
 
 Créer, à côté de la page française, un fichier avec le suffixe `.en` (ex. `pages/illustrations/kissaten.en.md`), avec le même front matter traduit (`title`, `description`, `alt` des images).

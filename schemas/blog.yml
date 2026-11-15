@@ -1,0 +1,13 @@
+# Schéma des billets de blog (section `blog`)
+description:
+  type: string
+  format: text
+  required: true
+  label: Description
+  description: Résumé du billet pour les moteurs de recherche et les réseaux sociaux (idéalement 120 à 160 caractères).
+image:
+  type: string
+  format: path
+  pattern: '^/images/blog/.+\.(png|jpe?g|gif|webp)$'
+  label: Image principale
+  description: Chemin de l'image de partage, depuis `assets/` (ex. `/images/blog/<slug-du-billet>/image-principale.png`).

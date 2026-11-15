@@ -1,0 +1,29 @@
+# Schéma des illustrations (section `illustrations`)
+description:
+  type: string
+  format: text
+  required: true
+  label: Description
+  description: Résumé de l'illustration pour les moteurs de recherche et les réseaux sociaux (idéalement 120 à 160 caractères).
+images:
+  type: list
+  min: 1
+  label: Images
+  description: Images de l'illustration, dans l'ordre d'affichage (la première sert de vignette).
+  items:
+    type: map
+    fields:
+      file:
+        type: string
+        format: path
+        required: true
+        pattern: '^[\w-]+\.(png|jpe?g|gif|webp)$'
+        label: Fichier
+        description: Nom du fichier seul (ex. `01.png`), placé dans `assets/images/illustrations/<slug-de-l-illustration>/`.
+      alt:
+        type: string
+        format: text
+        required: true
+        min: 1
+        label: Texte alternatif
+        description: Ce que montre l'image (personnages, décor, action…), pour les lecteurs d'écran et les moteurs de recherche.

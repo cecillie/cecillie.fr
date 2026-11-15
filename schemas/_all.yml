@@ -1,0 +1,17 @@
+# Schéma commun à toutes les pages (`*`)
+# https://cecil.app/documentation/configuration/pages/#pages-schema
+title:
+  type: string
+  format: text
+  required: true
+  label: Titre
+  description: Titre de la page, affiché en en-tête et dans l'onglet du navigateur.
+description:
+  type: string
+  format: text
+  label: Description
+  description: Résumé de la page pour les moteurs de recherche et les réseaux sociaux (idéalement 120 à 160 caractères).
+published:
+  type: bool
+  label: Publiée
+  description: Mettre à `false` pour ne pas publier la page (brouillon).
