@@ -4,11 +4,11 @@ description: "Azuki Hakari, notre compteur de haricots rouges, revient pour vous
 date: 2025-01-01
 published: false
 images:
-  - file: 01.jpg
+  - file: /images/illustrations/ake-ome-bonne-annee/01.jpg
     alt: "Ake ome, bonne année ! 1"
-  - file: 02.jpg
+  - file: /images/illustrations/ake-ome-bonne-annee/02.jpg
     alt: "Ake ome, bonne année ! 2"
-  - file: 03.jpg
+  - file: /images/illustrations/ake-ome-bonne-annee/03.jpg
     alt: "Ake ome, bonne année ! 3"
 ---
 Azuki Hakari, notre compteur de haricots rouges, revient pour vous souhaiter une belle nouvelle année !

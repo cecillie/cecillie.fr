@@ -4,13 +4,13 @@ description: "Gashadokuro est un squelette géant qui rôde la nuit dans les cam
 date: 2024-10-31
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-16-gashadokuro/01.png
     alt: "Gashadokuro 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-16-gashadokuro/02.png
     alt: "Gashadokuro 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2024-16-gashadokuro/03.png
     alt: "Gashadokuro 3"
-  - file: 04.png
+  - file: /images/illustrations/yokainktober-2024-16-gashadokuro/04.png
     alt: "Gashadokuro 4"
 ---
 Gashadokuro est un squelette géant qui rôde la nuit dans les campagnes. S’il aperçoit un promeneur nocturne, il rampe silencieusement jusqu’à les attraper et les écraser dans ses mains… Alors si vous entendez dans le silence de la nuit un bruit de claquement d’os, fuyez !

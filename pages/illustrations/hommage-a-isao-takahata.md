@@ -4,17 +4,17 @@ description: "Je m’autorise une petite aparté dans mes illustrations de yōka
 date: 2025-02-17
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/hommage-a-isao-takahata/01.png
     alt: "Hommage à Isao Takahata 1"
-  - file: 02.png
+  - file: /images/illustrations/hommage-a-isao-takahata/02.png
     alt: "Hommage à Isao Takahata 2"
-  - file: 03.png
+  - file: /images/illustrations/hommage-a-isao-takahata/03.png
     alt: "Hommage à Isao Takahata 3"
-  - file: 04.png
+  - file: /images/illustrations/hommage-a-isao-takahata/04.png
     alt: "Hommage à Isao Takahata 4"
-  - file: 05.png
+  - file: /images/illustrations/hommage-a-isao-takahata/05.png
     alt: "Hommage à Isao Takahata 5"
-  - file: 06.png
+  - file: /images/illustrations/hommage-a-isao-takahata/06.png
     alt: "Hommage à Isao Takahata 6"
 ---
 Je m’autorise une petite aparté dans mes illustrations de yōkai pour vous parler de ma passion - mon culte ?! - pour les œuvres de Isao Takahata. On associe beaucoup le studio Ghibli au travail de Hayao Miyazaki, mais les 2 n’en seraient pas là sans le génie et la finesse de Takahata.

@@ -4,13 +4,13 @@ description: "Le yōkai parapluie est de retour, et cette fois-ci il est accompa
 date: 2025-04-03
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/chochin-et-kara-obake/01.png
     alt: "Chōchin et Kara obake 1"
-  - file: 02.png
+  - file: /images/illustrations/chochin-et-kara-obake/02.png
     alt: "Chōchin et Kara obake 2"
-  - file: 03.png
+  - file: /images/illustrations/chochin-et-kara-obake/03.png
     alt: "Chōchin et Kara obake 3"
-  - file: 04.png
+  - file: /images/illustrations/chochin-et-kara-obake/04.png
     alt: "Chōchin et Kara obake 4"
 ---
 Le yōkai parapluie ☂️est de retour, et cette fois-ci il est accompagné de homologue lanterne🏮 !

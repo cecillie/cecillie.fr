@@ -4,13 +4,13 @@ description: "“Karorin, kororin, kankororin ! Trois yeux, deux dents !” Une 
 date: 2025-03-23
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/bakezori/01.png
     alt: "Bakezōri 1"
-  - file: 02.png
+  - file: /images/illustrations/bakezori/02.png
     alt: "Bakezōri 2"
-  - file: 03.png
+  - file: /images/illustrations/bakezori/03.png
     alt: "Bakezōri 3"
-  - file: 04.png
+  - file: /images/illustrations/bakezori/04.png
     alt: "Bakezōri 4"
 ---
 “Karorin, kororin, kankororin ! Trois yeux, deux dents !” Une vieille sandale dotée de 2 bras, 2 jambes et d’un grand œil, chante en boucle ce refrain inquiétant. Elle court dans les maisons pour effrayer les habitants endormis : voici bakezōri 🩴!

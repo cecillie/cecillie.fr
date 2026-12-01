@@ -4,9 +4,9 @@ description: "Ne vous fiez pas à ces pleurs de bébé ! C’est Konaki Jijii, l
 date: 2024-10-18
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-09-konaki-jijii/01.png
     alt: "Konaki jijii 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-09-konaki-jijii/02.png
     alt: "Konaki jijii 2"
 ---
 Ne vous fiez pas à ces pleurs de bébé ! C’est Konaki Jijii, le vieillard à l’allure de poupon qui vous attire dans son piège. Il se cache près des sentiers montagneux et se met à pleurer comme un bébé dès qu’un humain passe aux alentours.

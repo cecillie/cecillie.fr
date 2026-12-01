@@ -4,13 +4,13 @@ description: "Nouvelle aparté pour vous parler de l'œuvre culte de Ai Yazawa :
 date: 2025-05-26
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/nana/01.png
     alt: "Nana 1"
-  - file: 02.png
+  - file: /images/illustrations/nana/02.png
     alt: "Nana 2"
-  - file: 03.png
+  - file: /images/illustrations/nana/03.png
     alt: "Nana 3"
-  - file: 04.png
+  - file: /images/illustrations/nana/04.png
     alt: "Nana 4"
 ---
 Nouvelle aparté pour vous parler de l'œuvre culte de Ai Yazawa : l’incroyable, le magnifique, le tragique manga NANA !

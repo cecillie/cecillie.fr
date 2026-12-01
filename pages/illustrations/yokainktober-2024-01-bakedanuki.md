@@ -4,9 +4,9 @@ description: "Assez procrastiné, cette année je me lance dans le défi du #ink
 date: 2024-10-01
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-01-bakedanuki/01.png
     alt: "Bakedanuki 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-01-bakedanuki/02.png
     alt: "Bakedanuki 2"
 ---
 Assez procrastiné, cette année je me lance dans le défi du #inktober ! J’ai choisi un thème qui est ma petite marotte : les yōkai , yūrei et autres bakemono.

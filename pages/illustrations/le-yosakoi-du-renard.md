@@ -4,17 +4,17 @@ description: "Un jeune kitsune s’adonne au rythme envoûtant du yosakoi. Ses k
 date: 2025-06-05
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-yosakoi-du-renard/01.png
     alt: "Le yosakoi du renard 1"
-  - file: 02.png
+  - file: /images/illustrations/le-yosakoi-du-renard/02.png
     alt: "Le yosakoi du renard 2"
-  - file: 03.png
+  - file: /images/illustrations/le-yosakoi-du-renard/03.png
     alt: "Le yosakoi du renard 3"
-  - file: 04.png
+  - file: /images/illustrations/le-yosakoi-du-renard/04.png
     alt: "Le yosakoi du renard 4"
-  - file: 05.png
+  - file: /images/illustrations/le-yosakoi-du-renard/05.png
     alt: "Le yosakoi du renard 5"
-  - file: 06.png
+  - file: /images/illustrations/le-yosakoi-du-renard/06.png
     alt: "Le yosakoi du renard 6"
 ---
 Un jeune kitsune s’adonne au rythme envoûtant du yosakoi. Ses *kitsunebi* ondulent en rythme, enflammant la nuit pour danser jusqu’à l’aube. 🔥🦊

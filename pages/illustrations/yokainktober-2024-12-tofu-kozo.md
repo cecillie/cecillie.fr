@@ -4,9 +4,9 @@ description: "Qui veut du bon tōfu ? Mieux vaut éviter de manger celui de Tōf
 date: 2024-10-24
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-12-tofu-kozo/01.png
     alt: "Tōfu kozō 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-12-tofu-kozo/02.png
     alt: "Tōfu kozō 2"
 ---
 Qui veut du bon tōfu ? Mieux vaut éviter de manger celui de Tōfu Kozō, même s’il semble particulièrement appétissant : vous serez alors immédiatement recouvert de moisissure ! Mis-à-part ce léger détail, ils sont relativement inoffensifs et sont souvent mal traités par les yōkai plus puissants.

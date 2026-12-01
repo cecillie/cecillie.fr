@@ -4,13 +4,13 @@ description: "Notre oni 鬼 badass est de retour, délaissant son vieux sweat ti
 date: 2025-02-05
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/l-haori-de-l-oni/01.png
     alt: "L’haori de l’oni 1"
-  - file: 02.png
+  - file: /images/illustrations/l-haori-de-l-oni/02.png
     alt: "L’haori de l’oni 2"
-  - file: 03.png
+  - file: /images/illustrations/l-haori-de-l-oni/03.png
     alt: "L’haori de l’oni 3"
-  - file: 04.png
+  - file: /images/illustrations/l-haori-de-l-oni/04.png
     alt: "L’haori de l’oni 4"
 ---
 Notre oni 鬼 badass est de retour, délaissant son vieux sweat tigré oversize pour arborer son plus bel haori 羽織 … aux motifs tigrés bien sûr !

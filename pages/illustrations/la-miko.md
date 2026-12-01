@@ -4,13 +4,13 @@ description: "Cette illustration m’a été inspirée par le vernissage de l’
 date: 2025-11-27
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/la-miko/01.png
     alt: "La Miko 1"
-  - file: 02.png
+  - file: /images/illustrations/la-miko/02.png
     alt: "La Miko 2"
-  - file: 03.png
+  - file: /images/illustrations/la-miko/03.png
     alt: "La Miko 3"
-  - file: 04.png
+  - file: /images/illustrations/la-miko/04.png
     alt: "La Miko 4"
 ---
 Cette illustration m’a été inspirée par le vernissage de l’exposition de Hisayuki Doi @hisayuki\_doi, chez @atelier\_archi.bossa à Paris. ✨

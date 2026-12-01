@@ -4,9 +4,9 @@ description: "Umi Bōzu 海坊主, le “bonze de la mer”, est un yōkai marin
 date: 2024-10-14
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-07-umi-bozu/01.png
     alt: "Umi bōzu 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-07-umi-bozu/02.png
     alt: "Umi bōzu 2"
 ---
 Umi Bōzu 海坊主, le “bonze de la mer”, est un yōkai marin. Il apparaît la nuit lorsque la mer est calme et sereine : les vagues et le temps se déchaînent alors brusquement. Umi Bōzu est rarement solitaire et émerge généralement en groupe des profondeurs marines. Leur gros kiff est de faire chavirer les navires et de provoquer des naufrages.

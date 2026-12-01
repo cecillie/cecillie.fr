@@ -3,13 +3,13 @@ title: "Le ruisseau aux ramune • ラムネの小川"
 description: "Caché dans la montagne près de Chizu, se trouve un lieu magique où les bouteilles de limonade prennent des bains de fraîcheur dans les ruisseaux…"
 date: 2026-07-26
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-ruisseau-aux-ramune/01.png
     alt: "Aquarelle signée : deux bouteilles de ramune marquées « ラムネ » rafraîchies dans un ruisseau limpide, entre des rameaux verts et des galets."
-  - file: 02.png
+  - file: /images/illustrations/le-ruisseau-aux-ramune/02.png
     alt: "Gros plan des bouteilles de ramune bleues immergées dans l’eau vive du ruisseau, sous des rameaux verts et entre deux rochers."
-  - file: 03.png
+  - file: /images/illustrations/le-ruisseau-aux-ramune/03.png
     alt: "Détail des rameaux verts et des reflets de lumière à la surface de l’eau, au-dessus du goulot d’une bouteille de ramune."
-  - file: 04.png
+  - file: /images/illustrations/le-ruisseau-aux-ramune/04.png
     alt: "Détail d’une bouteille de ramune à l’inscription rouge « ラムネ » et d’un rocher sous le courant clair du ruisseau."
 ---
 Caché dans la montagne près de Chizu, se trouve un lieu magique où les bouteilles de limonade prennent des bains de fraîcheur dans les ruisseaux…

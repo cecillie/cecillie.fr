@@ -4,13 +4,13 @@ description: "Petit aparté pour participer au DTIYS (draw this in your style) p
 date: 2025-03-16
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/l-enfant-sauvage/01.png
     alt: "L’enfant sauvage 1"
-  - file: 02.png
+  - file: /images/illustrations/l-enfant-sauvage/02.png
     alt: "L’enfant sauvage 2"
-  - file: 03.png
+  - file: /images/illustrations/l-enfant-sauvage/03.png
     alt: "L’enfant sauvage 3"
-  - file: 04.png
+  - file: /images/illustrations/l-enfant-sauvage/04.png
     alt: "L’enfant sauvage 4"
 ---
 Petit aparté pour participer au DTIYS (draw this in your style) proposé par @charline\_lemoal. Je ne participe jamais à ce type de challenge, mais son enfant sauvage m’a rudement donné envie de participer… car n’a-t-elle pas un petit air de yōkai après tout 😏?  

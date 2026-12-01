@@ -4,9 +4,9 @@ description: "Reconnaissables par leur peau rouge carmin, les tengu sont à la f
 date: 2024-10-20
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-10-tengu/01.png
     alt: "Tengu 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-10-tengu/02.png
     alt: "Tengu 2"
 ---
 Reconnaissables par leur peau rouge carmin, les tengu sont à la fois des yōkai et des kami, ces puissantes divinités shintoïstes. Ils apparaissent dès la fin de la période Heian (X°siècle).

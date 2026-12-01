@@ -4,15 +4,15 @@ description: "Installé au comptoir d'un izakaya bien caché, notre jeune kappa 
 date: 2025-01-29
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-ramen-du-kappa/01.png
     alt: "Le rāmen du kappa 1"
-  - file: 02.png
+  - file: /images/illustrations/le-ramen-du-kappa/02.png
     alt: "Le rāmen du kappa 2"
-  - file: 03.png
+  - file: /images/illustrations/le-ramen-du-kappa/03.png
     alt: "Le rāmen du kappa 3"
-  - file: 04.png
+  - file: /images/illustrations/le-ramen-du-kappa/04.png
     alt: "Le rāmen du kappa 4"
-  - file: 05.png
+  - file: /images/illustrations/le-ramen-du-kappa/05.png
     alt: "Le rāmen du kappa 5"
 ---
 Installé au comptoir d'un izakaya bien caché, notre jeune kappa savoure son bol de ramen (végan, bien sûr), agrémenté de quelques edamame bien vinaigrés. Sourire au bec, quelques gorgées d’un ramune bien frais viendront hydrater sa coupelle d’eau nichée au sommet de son crâne. いただけます !

@@ -4,15 +4,15 @@ description: "Deux tanukis de l’île de Shikoku s’entraînent à danser l’
 date: 2025-01-20
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/tanukis-dansant-l-awa-odori/01.png
     alt: "Tanukis dansant l’Awa Odori 1"
-  - file: 02.jpg
+  - file: /images/illustrations/tanukis-dansant-l-awa-odori/02.jpg
     alt: "Tanukis dansant l’Awa Odori 2"
-  - file: 03.jpg
+  - file: /images/illustrations/tanukis-dansant-l-awa-odori/03.jpg
     alt: "Tanukis dansant l’Awa Odori 3"
-  - file: 04.jpg
+  - file: /images/illustrations/tanukis-dansant-l-awa-odori/04.jpg
     alt: "Tanukis dansant l’Awa Odori 4"
-  - file: 05.jpg
+  - file: /images/illustrations/tanukis-dansant-l-awa-odori/05.jpg
     alt: "Tanukis dansant l’Awa Odori 5"
 ---
 Deux tanukis de l’île de Shikoku s’entraînent à danser l’Awa Odori, la “danse des fous”. Des fous ? Que dis-je ?! Des tanukis !

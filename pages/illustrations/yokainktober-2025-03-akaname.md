@@ -4,11 +4,11 @@ description: "Aujourd’hui c’est @sandra qui m’a soufflé le yōkai du jour
 date: 2025-10-07
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2025-03-akaname/01.png
     alt: "Akaname 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2025-03-akaname/02.png
     alt: "Akaname 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2025-03-akaname/03.png
     alt: "Akaname 3"
 ---
 Aujourd’hui c’est @sandra qui m’a soufflé le yōkai du jour : voici Akaname, sûrement le yōkai le plus crade de tout le folklore japonais !

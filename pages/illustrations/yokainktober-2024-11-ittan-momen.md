@@ -4,9 +4,9 @@ description: "Si vous apercevez une longue bande de tissu blanc qui volette dans
 date: 2024-10-22
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-11-ittan-momen/01.png
     alt: "Ittan momen 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-11-ittan-momen/02.png
     alt: "Ittan momen 2"
 ---
 Si vous apercevez une longue bande de tissu blanc qui volette dans la nuit, c’est certainement Ittan Momen, ce tsukumogami formé à partir d'un rouleau de coton de 10 mètres de long. Rappelez-vous, les tsukumogami sont ces objets de plus de 100 ans qui prennent vie pour nous faire quelques farces plus ou moins périlleuses.

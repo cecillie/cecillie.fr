@@ -4,9 +4,9 @@ description: "Oubliez les ronrons et les airs kawaii, les Neko Mata détestent l
 date: 2024-10-26
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-13-nekomata/01.png
     alt: "Nekomata 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-13-nekomata/02.png
     alt: "Nekomata 2"
 ---
 Oubliez les ronrons et les airs kawaii, les Neko Mata détestent les humains et s’attaquent à eux sans aucune pitié. Ils se promènent en marchant sur leurs pattes arrières, affichant leurs airs arrogants et méprisants. Ils peuvent invoquer des feux follets et contrôler les cadavres comme des marionnettes grâce à leurs pouvoirs de nécromancie. Doués de parole, ils utilisent leurs aptitudes pour asservir les humains à leur guise.

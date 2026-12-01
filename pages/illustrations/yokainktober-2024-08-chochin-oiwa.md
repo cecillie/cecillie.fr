@@ -4,9 +4,9 @@ description: "Chōchin Oiwa est une lanterne possédée par l’esprit de Oiwa."
 date: 2024-10-16
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-08-chochin-oiwa/01.png
     alt: "Chōchin Oiwa 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-08-chochin-oiwa/02.png
     alt: "Chōchin Oiwa 2"
 ---
 Chōchin Oiwa est une lanterne possédée par l’esprit de Oiwa. Oiwa est une jeune épouse sans le sous, héroïne de la célèbre pièce de théâtre kabuki “Tōkaidō Yotsuya kaidan”, écrit en 1825 par Tsuruya Namboku IV.

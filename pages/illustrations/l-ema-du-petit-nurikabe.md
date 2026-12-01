@@ -4,19 +4,19 @@ description: "Je rêvais depuis longtemps de découvrir la ville natale de Shige
 date: 2025-07-22
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/01.png
     alt: "L’ema du petit nurikabe ! 1"
-  - file: 02.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/02.png
     alt: "L’ema du petit nurikabe ! 2"
-  - file: 03.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/03.png
     alt: "L’ema du petit nurikabe ! 3"
-  - file: 04.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/04.png
     alt: "L’ema du petit nurikabe ! 4"
-  - file: 05.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/05.png
     alt: "L’ema du petit nurikabe ! 5"
-  - file: 06.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/06.png
     alt: "L’ema du petit nurikabe ! 6"
-  - file: 07.png
+  - file: /images/illustrations/l-ema-du-petit-nurikabe/07.png
     alt: "L’ema du petit nurikabe ! 7"
 ---
 Je rêvais depuis longtemps de découvrir la ville natale de Shigeru Mizuki, l’auteur de génie de GeGeGe no Kitarō et tant d’autres mangas fabuleux qui occupent une place précieuse dans ma bibliothèque.
