@@ -70,9 +70,9 @@ title: Titre de l'illustration
 description: "Description de l’illustration (idéalement 120 à 160 caractères)."
 date: AAAA-MM-JJ
 images:
-  - file: 01.png
+  - file: /images/illustrations/<slug-de-l-illustration>/01.png
     alt: Ce que montre l’image 1 (personnages, décor, action…)
-  - file: 02.png
+  - file: /images/illustrations/<slug-de-l-illustration>/02.png
     alt: Ce que montre l’image 2
 ---
 ```
@@ -83,7 +83,7 @@ Puis rédiger le texte d'accompagnement en Markdown après le front matter.
 
 Placer les images dans `assets/images/illustrations/<slug-de-l-illustration>/`.
 
-Les nommer de manière séquentielle (`01.png`, `02.png`, etc.) et les lister dans le front matter `images`.
+Les nommer de manière séquentielle (`01.png`, `02.png`, etc.) et les lister dans le front matter `images` avec leur chemin depuis `assets/` (ex. `/images/illustrations/<slug-de-l-illustration>/01.png`).
 
 > Le texte alternatif (`alt`) décrit ce que l’on voit sur l’image, pour les personnes qui ne la voient pas (lecteurs d’écran) et pour les moteurs de recherche : éviter « Titre 1 », « Titre 2 »…
 
