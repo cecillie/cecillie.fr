@@ -4,15 +4,15 @@ description: "Un Totoro des neiges pour vous souhaiter de belles fêtes de fin d
 date: 2025-12-23
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/bonnes-fetes/01.png
     alt: "Bonnes fêtes ! 1"
-  - file: 02.png
+  - file: /images/illustrations/bonnes-fetes/02.png
     alt: "Bonnes fêtes ! 2"
-  - file: 03.png
+  - file: /images/illustrations/bonnes-fetes/03.png
     alt: "Bonnes fêtes ! 3"
-  - file: 04.png
+  - file: /images/illustrations/bonnes-fetes/04.png
     alt: "Bonnes fêtes ! 4"
-  - file: 05.png
+  - file: /images/illustrations/bonnes-fetes/05.png
     alt: "Bonnes fêtes ! 5"
 ---
 ☃️ Un Totoro des neiges pour vous souhaiter de belles fêtes de fin d’année ❄️✨

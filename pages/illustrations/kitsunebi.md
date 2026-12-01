@@ -4,15 +4,15 @@ description: "Deux renardeaux profitent du lourd sommeil du grand renard roux po
 date: 2025-03-09
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/kitsunebi/01.png
     alt: "Kitsunebi 1"
-  - file: 02.png
+  - file: /images/illustrations/kitsunebi/02.png
     alt: "Kitsunebi 2"
-  - file: 03.png
+  - file: /images/illustrations/kitsunebi/03.png
     alt: "Kitsunebi 3"
-  - file: 04.png
+  - file: /images/illustrations/kitsunebi/04.png
     alt: "Kitsunebi 4"
-  - file: 05.png
+  - file: /images/illustrations/kitsunebi/05.png
     alt: "Kitsunebi 5"
 ---
 Deux renardeaux profitent du lourd sommeil du grand renard roux pour jouer, insouciants, avec des feux de renard, dit kitsunebi 🔥.

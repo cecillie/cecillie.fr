@@ -4,9 +4,9 @@ description: "Démons féroces, porteurs de désastres, les Oni infligent des to
 date: 2024-10-29
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-14-oni/01.png
     alt: "Oni 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-14-oni/02.png
     alt: "Oni 2"
 ---
 Démons féroces, porteurs de désastres, les Oni infligent des tortures indescriptibles aux humains les plus mauvais. Ils sont généralement représentés avec une peau rouge (ou parfois bleue), de longs cheveux noirs et au minimum deux cornes. Ils portent des pagnes en peaux de bête.

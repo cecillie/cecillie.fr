@@ -3,19 +3,19 @@ title: Le Shinboku • しんぼく
 description: "Dans les profondeurs de la montagne sacrée, notre jeune fille poursuit son chemin, accompagnée de son jeune chōchin obake."
 date: 2026-03-09
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-shinboku/01.png
     alt: Le Shinboku 1
-  - file: 02.png
+  - file: /images/illustrations/le-shinboku/02.png
     alt: Le Shinboku 2
-  - file: 03.png
+  - file: /images/illustrations/le-shinboku/03.png
     alt: Le Shinboku 3
-  - file: 04.png
+  - file: /images/illustrations/le-shinboku/04.png
     alt: Le Shinboku 4
-  - file: 05.png
+  - file: /images/illustrations/le-shinboku/05.png
     alt: Le Shinboku 5
-  - file: 06.png
+  - file: /images/illustrations/le-shinboku/06.png
     alt: Le Shinboku 6
-  - file: 07.png
+  - file: /images/illustrations/le-shinboku/07.png
     alt: Le Shinboku 7
 ---
 Dans les profondeurs de la montagne sacrée ⛰️, notre jeune fille poursuit son chemin, accompagnée de son jeune chōchin obake 🏮. Guidée par une lumière presque divine, elle découvre un gigantesque arbre 🍃 qui se dresse au cœur de la forêt. Va-t-elle apercevoir l’esprit de ce grand shinboku ✨ ?

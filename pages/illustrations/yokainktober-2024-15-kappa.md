@@ -4,11 +4,11 @@ description: "À mi-chemin entre le canard et la tortue, le kappa est un yōkai 
 date: 2024-10-30
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-15-kappa/01.png
     alt: "Kappa 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-15-kappa/02.png
     alt: "Kappa 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2024-15-kappa/03.png
     alt: "Kappa 3"
 ---
 À mi-chemin entre le canard et la tortue, le kappa est un yōkai amphibien à l’apparence humanoïde, qui habite les lacs et les rivières.

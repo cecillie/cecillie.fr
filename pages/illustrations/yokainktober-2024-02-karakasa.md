@@ -4,9 +4,9 @@ description: "Voici l’étrange karakasa, appelé aussi kasabake 傘ばけ, le 
 date: 2024-10-02
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-02-karakasa/01.png
     alt: "Karakasa 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-02-karakasa/02.png
     alt: "Karakasa 2"
 ---
 Voici l’étrange karakasa, appelé aussi kasabake 傘ばけ, le “monstre parapluie”. Il fait partie de la famille des tsukumogami, ces objets du quotidien qui se transforment en yōkai après cent ans d'existence.

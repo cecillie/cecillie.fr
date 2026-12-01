@@ -4,17 +4,17 @@ description: "Immense coup de cœur pour cette jolie ville nichée entre mer et 
 date: 2025-09-23
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/kurayoshi/01.png
     alt: "Kurayoshi 1"
-  - file: 02.png
+  - file: /images/illustrations/kurayoshi/02.png
     alt: "Kurayoshi 2"
-  - file: 03.png
+  - file: /images/illustrations/kurayoshi/03.png
     alt: "Kurayoshi 3"
-  - file: 04.png
+  - file: /images/illustrations/kurayoshi/04.png
     alt: "Kurayoshi 4"
-  - file: 05.png
+  - file: /images/illustrations/kurayoshi/05.png
     alt: "Kurayoshi 5"
-  - file: 06.png
+  - file: /images/illustrations/kurayoshi/06.png
     alt: "Kurayoshi 6"
 ---
 Immense coup de cœur pour cette jolie ville nichée entre mer et montagne 💙. Kurayoshi est connue pour ses entrepôts kura aux murs blancs, qui lui donnent son nom.   

@@ -4,11 +4,11 @@ description: "On continue ce #yokainktober participatif, aujourd’hui inspiré 
 date: 2025-10-03
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2025-02-yuki-onna/01.png
     alt: "Yuki Onna 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2025-02-yuki-onna/02.png
     alt: "Yuki Onna 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2025-02-yuki-onna/03.png
     alt: "Yuki Onna 3"
 ---
 On continue ce #yokainktober participatif, aujourd’hui inspiré d’une brillante idée de @lapastillecamille ! Voici Yuki Onna 👘❄️ , militante dévouée qui lutte pour protéger le permafrost 🧊💔.

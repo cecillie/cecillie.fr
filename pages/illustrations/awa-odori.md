@@ -4,17 +4,17 @@ description: "Recherche de personnages pratiquant l’Awa Odori, la “danse des
 date: 2024-11-25
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/awa-odori/01.png
     alt: "Awa Odori 1"
-  - file: 02.png
+  - file: /images/illustrations/awa-odori/02.png
     alt: "Awa Odori 2"
-  - file: 03.png
+  - file: /images/illustrations/awa-odori/03.png
     alt: "Awa Odori 3"
-  - file: 04.png
+  - file: /images/illustrations/awa-odori/04.png
     alt: "Awa Odori 4"
-  - file: 05.png
+  - file: /images/illustrations/awa-odori/05.png
     alt: "Awa Odori 5"
-  - file: 06.png
+  - file: /images/illustrations/awa-odori/06.png
     alt: "Awa Odori 6"
 ---
 Recherche de personnages pratiquant l’Awa Odori, la “danse des fous”.

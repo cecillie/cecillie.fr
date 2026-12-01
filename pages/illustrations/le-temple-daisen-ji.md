@@ -4,17 +4,17 @@ description: "Juillet, fin de journée au cœur du harassant et humide été jap
 date: 2025-08-28
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-temple-daisen-ji/01.png
     alt: "Le temple Daisen-ji 1"
-  - file: 02.png
+  - file: /images/illustrations/le-temple-daisen-ji/02.png
     alt: "Le temple Daisen-ji 2"
-  - file: 03.png
+  - file: /images/illustrations/le-temple-daisen-ji/03.png
     alt: "Le temple Daisen-ji 3"
-  - file: 04.png
+  - file: /images/illustrations/le-temple-daisen-ji/04.png
     alt: "Le temple Daisen-ji 4"
-  - file: 05.png
+  - file: /images/illustrations/le-temple-daisen-ji/05.png
     alt: "Le temple Daisen-ji 5"
-  - file: 06.png
+  - file: /images/illustrations/le-temple-daisen-ji/06.png
     alt: "Le temple Daisen-ji 6"
 ---
 Juillet, fin de journée au cœur du harassant et humide été japonais. Perché sur les hauteurs du mont Daisen se dresse le temple Daisen-ji.

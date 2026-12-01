@@ -4,9 +4,9 @@ description: "Voici la charmante rokurokubi, qui peut étirer son cou la nuit po
 date: 2024-10-04
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-03-rokurokubi/01.png
     alt: "Rokurokubi 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-03-rokurokubi/02.png
     alt: "Rokurokubi 2"
 ---
 Voici la charmante rokurokubi, qui peut étirer son cou la nuit pour chercher sa victime. Méfiez-vous car le jour, c’est une personne totalement ordinaire, qui a rarement conscience de son état nocturne ! Elle est généralement représentée en femme, mais il existe aussi des hommes rokurokubi, comme on peut le voir dans les oeuvres de Katsushika Hokusai. On dit que c’est une simple humaine qui a été maudite, et qu’elle aspire la force vitale de ses victimes. Certaines ont la faculté de détacher leur tête, ce qui doit s’avérer être bien plus pratique : on les appelle les nukekubi (ぬけくび).

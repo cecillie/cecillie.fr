@@ -4,9 +4,9 @@ description: "On ne va pas parler de la bière, mais du légendaire Kirin, qui n
 date: 2024-10-09
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-05-kirin/01.png
     alt: "Kirin 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-05-kirin/02.png
     alt: "Kirin 2"
 ---
 On ne va pas parler de la bière, mais du légendaire Kirin, qui ne se montre qu’une fois tous les 1000 ans. Synonyme de bon présage, il est issu de la mythologie chinoise (qilin). Au Japon, Kirin est considéré comme l'animal le plus puissant et le plus sacré, et est parfois élevé au rang de kami 神 (dieu).

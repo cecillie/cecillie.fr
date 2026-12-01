@@ -4,9 +4,9 @@ description: "Un de mes petits favoris : Nurikabe, dit “l’emmureur”. Nurik
 date: 2024-10-06
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2024-04-nurikabe/01.png
     alt: "Nurikabe 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2024-04-nurikabe/02.png
     alt: "Nurikabe 2"
 ---
 Un de mes petits favoris : Nurikabe, dit “l’emmureur”. Nurikabe, c’est la force tranquille sous forme d’un grand bloc de pierre déprimé !

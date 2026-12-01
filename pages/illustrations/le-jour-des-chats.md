@@ -4,9 +4,9 @@ description: "Happy neko no hi ! Aujourd’hui au Japon, c’est le jour des cha
 date: 2025-02-22
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-jour-des-chats/01.png
     alt: "Le jour des chats 1"
-  - file: 02.png
+  - file: /images/illustrations/le-jour-des-chats/02.png
     alt: "Le jour des chats 2"
 ---
 Happy neko no hi ! Aujourd’hui au Japon, c’est le jour des chats, fêtée tous les 22 février depuis plus de 20 ans. Pour fêter cela, voici un nekomata chic et arrogant comme tous les chats 😽

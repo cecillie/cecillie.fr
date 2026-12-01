@@ -4,13 +4,13 @@ description: "Yuki Onna, la femme des neiges, est un terrifiant yōkai qui appar
 date: 2025-03-13
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yuki-onna/01.png
     alt: "Yuki Onna 1"
-  - file: 02.png
+  - file: /images/illustrations/yuki-onna/02.png
     alt: "Yuki Onna 2"
-  - file: 03.png
+  - file: /images/illustrations/yuki-onna/03.png
     alt: "Yuki Onna 3"
-  - file: 04.png
+  - file: /images/illustrations/yuki-onna/04.png
     alt: "Yuki Onna 4"
 ---
 Yuki Onna, la femme des neiges ❄️, est un terrifiant yōkai qui apparaît les nuits de blizzard. Souvent représentée comme une jolie et mignonne princesse des neiges, elle est en réalité redoutable et laisse derrière elle quantité de victimes, congelés comme des cornets de glace 🍧!   

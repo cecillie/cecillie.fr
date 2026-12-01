@@ -17,9 +17,9 @@ images:
         type: string
         format: path
         required: true
-        pattern: '^[\w-]+\.(png|jpe?g|gif|webp)$'
+        pattern: '^/images/illustrations/.+\.(png|jpe?g|gif|webp)$'
         label: Fichier
-        description: Nom du fichier seul (ex. `01.png`), placé dans `assets/images/illustrations/<slug-de-l-illustration>/`.
+        description: Chemin de l'image, depuis `assets/` (ex. `/images/illustrations/<slug-de-l-illustration>/01.png`).
       alt:
         type: string
         format: text

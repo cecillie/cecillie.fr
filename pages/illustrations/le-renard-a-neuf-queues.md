@@ -4,19 +4,19 @@ description: "Le renard à neuf queues, aussi appelé kyūbi no kitsune (九尾�
 date: 2025-04-28
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/01.png
     alt: "Le renard à neuf queues 1"
-  - file: 02.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/02.png
     alt: "Le renard à neuf queues 2"
-  - file: 03.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/03.png
     alt: "Le renard à neuf queues 3"
-  - file: 04.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/04.png
     alt: "Le renard à neuf queues 4"
-  - file: 05.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/05.png
     alt: "Le renard à neuf queues 5"
-  - file: 06.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/06.png
     alt: "Le renard à neuf queues 6"
-  - file: 07.png
+  - file: /images/illustrations/le-renard-a-neuf-queues/07.png
     alt: "Le renard à neuf queues 7"
 ---
 Le renard à neuf queues, aussi appelé *kyūbi no kitsune* (九尾の狐), est une créature légendaire élevée au rang de divinité. Cet esprit renard est considéré comme l’un des yōkai les plus puissants.⁠

@@ -4,11 +4,11 @@ description: "Connaissez vous l’influenceuse food la plus célèbre des yōkai
 date: 2025-10-13
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2025-04-futakuchi-onna/01.png
     alt: "Futakuchi Onna 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2025-04-futakuchi-onna/02.png
     alt: "Futakuchi Onna 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2025-04-futakuchi-onna/03.png
     alt: "Futakuchi Onna 3"
 ---
 Connaissez vous l’influenceuse food la plus célèbre des yōkai ? Voici Futakuchi Onna, alias Foodakuchi-chan🥢(｡◕‿‿◕｡) ! Accro au matcha ube latte, sa bouche arrière préfère les dango et les taiyaki glacés… yummy yummy ! Un grand merci à @stan\_sool qui m’a soufflé le yōkai du jour !

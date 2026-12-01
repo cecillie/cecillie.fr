@@ -4,11 +4,11 @@ description: "C’est reparti pour un nouvel #Inktober, toujours sous le signe d
 date: 2025-10-01
 published: false
 images:
-  - file: 01.png
+  - file: /images/illustrations/yokainktober-2025-01-kappa/01.png
     alt: "Kappa 1"
-  - file: 02.png
+  - file: /images/illustrations/yokainktober-2025-01-kappa/02.png
     alt: "Kappa 2"
-  - file: 03.png
+  - file: /images/illustrations/yokainktober-2025-01-kappa/03.png
     alt: "Kappa 3"
 ---
 C’est reparti pour un nouvel #Inktober, toujours sous le signe des yōkai ! 👻✨
