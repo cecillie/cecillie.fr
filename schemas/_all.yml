@@ -11,7 +11,7 @@ description:
   format: text
   label: Description
   description: Résumé de la page pour les moteurs de recherche et les réseaux sociaux (idéalement 120 à 160 caractères).
-published:
+draft:
   type: bool
-  label: Publiée
-  description: Mettre à `false` pour ne pas publier la page (brouillon).
+  label: Brouillon
+  description: Mettre à `true` pour ne pas publier la page (brouillon).
