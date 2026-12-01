@@ -51,9 +51,11 @@ content:
         fields:
           - name: file
             label: Fichier
-            type: string
+            type: image
             required: true
-            description: "Nom du fichier seul, ex. : 01.png"
+            description: "Chemin depuis `assets/`, ex. : /images/illustrations/<nom-de-la-page>/01.png"
+            options:
+              path: assets/images/illustrations
           - name: alt
             label: Texte alternatif
             type: string
