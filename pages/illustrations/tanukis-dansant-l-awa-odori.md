@@ -2,7 +2,7 @@
 title: "Tanukis dansant l’Awa Odori • タヌキのあわおどり"
 description: "Deux tanukis de l’île de Shikoku s’entraînent à danser l’Awa Odori, la “danse des fous”."
 date: 2025-01-20
-published: false
+draft: true
 images:
   - file: /images/illustrations/tanukis-dansant-l-awa-odori/01.png
     alt: "Tanukis dansant l’Awa Odori 1"

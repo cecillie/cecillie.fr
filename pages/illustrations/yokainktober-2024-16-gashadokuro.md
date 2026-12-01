@@ -2,7 +2,7 @@
 title: "Gashadokuro • がしゃどくろ • Yōkainktober 16"
 description: "Gashadokuro est un squelette géant qui rôde la nuit dans les campagnes."
 date: 2024-10-31
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-16-gashadokuro/01.png
     alt: "Gashadokuro 1"

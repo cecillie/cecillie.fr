@@ -2,7 +2,7 @@
 title: "Konaki jijii • 子なきじじい • Yōkainktober 09"
 description: "Ne vous fiez pas à ces pleurs de bébé ! C’est Konaki Jijii, le vieillard à l’allure de poupon qui vous attire dans son piège."
 date: 2024-10-18
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-09-konaki-jijii/01.png
     alt: "Konaki jijii 1"

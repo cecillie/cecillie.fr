@@ -2,7 +2,7 @@
 title: "Le yosakoi du renard • 狐のよさこい"
 description: "Un jeune kitsune s’adonne au rythme envoûtant du yosakoi. Ses kitsunebi ondulent en rythme, enflammant la nuit pour danser jusqu’à l’aube."
 date: 2025-06-05
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-yosakoi-du-renard/01.png
     alt: "Le yosakoi du renard 1"

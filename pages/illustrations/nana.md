@@ -2,7 +2,7 @@
 title: "Nana • ナナ"
 description: "Nouvelle aparté pour vous parler de l'œuvre culte de Ai Yazawa : l’incroyable, le magnifique, le tragique manga NANA !"
 date: 2025-05-26
-published: false
+draft: true
 images:
   - file: /images/illustrations/nana/01.png
     alt: "Nana 1"

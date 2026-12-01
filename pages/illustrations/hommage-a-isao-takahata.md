@@ -2,7 +2,7 @@
 title: "Hommage à Isao Takahata • ありがとうございました Takahataさん !"
 description: "Je m’autorise une petite aparté dans mes illustrations de yōkai pour vous parler de ma passion - mon culte ?!"
 date: 2025-02-17
-published: false
+draft: true
 images:
   - file: /images/illustrations/hommage-a-isao-takahata/01.png
     alt: "Hommage à Isao Takahata 1"

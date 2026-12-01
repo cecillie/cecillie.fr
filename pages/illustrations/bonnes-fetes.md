@@ -2,7 +2,7 @@
 title: "Bonnes fêtes ! • よいお年を !"
 description: "Un Totoro des neiges pour vous souhaiter de belles fêtes de fin d’année"
 date: 2025-12-23
-published: false
+draft: true
 images:
   - file: /images/illustrations/bonnes-fetes/01.png
     alt: "Bonnes fêtes ! 1"

@@ -2,7 +2,7 @@
 title: "Le renard à neuf queues • 九尾の狐"
 description: "Le renard à neuf queues, aussi appelé kyūbi no kitsune (九尾の狐), est une créature légendaire élevée au rang de divinité."
 date: 2025-04-28
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-renard-a-neuf-queues/01.png
     alt: "Le renard à neuf queues 1"

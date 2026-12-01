@@ -2,7 +2,7 @@
 title: "Rokurokubi • ろくろくび • Yōkainktober 03"
 description: "Voici la charmante rokurokubi, qui peut étirer son cou la nuit pour chercher sa victime."
 date: 2024-10-04
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-03-rokurokubi/01.png
     alt: "Rokurokubi 1"

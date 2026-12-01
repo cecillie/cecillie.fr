@@ -2,7 +2,7 @@
 title: "Tengu • てんぐ • Yōkainktober 10"
 description: "Reconnaissables par leur peau rouge carmin, les tengu sont à la fois des yōkai et des kami, ces puissantes divinités shintoïstes."
 date: 2024-10-20
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-10-tengu/01.png
     alt: "Tengu 1"

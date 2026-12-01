@@ -2,7 +2,7 @@
 title: "Karakasa • からかさ • Yōkainktober 02"
 description: "Voici l’étrange karakasa, appelé aussi kasabake 傘ばけ, le “monstre parapluie”."
 date: 2024-10-02
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-02-karakasa/01.png
     alt: "Karakasa 1"

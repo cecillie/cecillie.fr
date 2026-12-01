@@ -2,7 +2,7 @@
 title: "Yuki Onna • ゆき女 • Yōkainktober 02"
 description: "On continue ce #yokainktober participatif, aujourd’hui inspiré d’une brillante idée de @lapastillecamille !"
 date: 2025-10-03
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2025-02-yuki-onna/01.png
     alt: "Yuki Onna 1"

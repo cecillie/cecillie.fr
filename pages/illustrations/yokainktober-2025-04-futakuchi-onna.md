@@ -2,7 +2,7 @@
 title: "Futakuchi Onna • ふたくち女 • Yōkainktober 04"
 description: "Connaissez vous l’influenceuse food la plus célèbre des yōkai ?"
 date: 2025-10-13
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2025-04-futakuchi-onna/01.png
     alt: "Futakuchi Onna 1"

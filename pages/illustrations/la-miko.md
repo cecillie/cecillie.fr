@@ -2,7 +2,7 @@
 title: "La Miko • 巫女"
 description: "Cette illustration m’a été inspirée par le vernissage de l’exposition de Hisayuki Doi @hisayuki_doi, chez @atelier_archi.bossa à Paris."
 date: 2025-11-27
-published: false
+draft: true
 images:
   - file: /images/illustrations/la-miko/01.png
     alt: "La Miko 1"

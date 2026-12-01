@@ -2,7 +2,7 @@
 title: "Nekomata • ねこまた • Yōkainktober 13"
 description: "Oubliez les ronrons et les airs kawaii, les Neko Mata détestent les humains et s’attaquent à eux sans aucune pitié."
 date: 2024-10-26
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-13-nekomata/01.png
     alt: "Nekomata 1"

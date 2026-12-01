@@ -2,7 +2,7 @@
 title: "Encore une oni ?! • おにですか？"
 description: ""
 date: 2024-12-13
-published: false
+draft: true
 images:
   - file: /images/illustrations/encore-une-oni/01.jpg
     alt: "Encore une oni ?! 1"

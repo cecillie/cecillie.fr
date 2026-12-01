@@ -2,7 +2,7 @@
 title: "Ittan momen • いったんもめん • Yōkainktober 11"
 description: "Si vous apercevez une longue bande de tissu blanc qui volette dans la nuit, c’est certainement Ittan Momen, ce tsukumogami formé à partir d'un rouleau de coton de 10 mètres de long."
 date: 2024-10-22
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-11-ittan-momen/01.png
     alt: "Ittan momen 1"

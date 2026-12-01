@@ -2,7 +2,7 @@
 title: "Kappa • かっぱ • Yōkainktober 15"
 description: "À mi-chemin entre le canard et la tortue, le kappa est un yōkai amphibien à l’apparence humanoïde, qui habite les lacs et les rivières."
 date: 2024-10-30
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-15-kappa/01.png
     alt: "Kappa 1"

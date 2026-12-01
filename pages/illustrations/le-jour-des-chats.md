@@ -2,7 +2,7 @@
 title: "Le jour des chats • 猫の日"
 description: "Happy neko no hi ! Aujourd’hui au Japon, c’est le jour des chats, fêtée tous les 22 février depuis plus de 20 ans."
 date: 2025-02-22
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-jour-des-chats/01.png
     alt: "Le jour des chats 1"

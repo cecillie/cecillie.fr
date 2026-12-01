@@ -2,7 +2,7 @@
 title: "Umi bōzu • うみぼうず • Yōkainktober 07"
 description: "Umi Bōzu 海坊主, le “bonze de la mer”, est un yōkai marin. Il apparaît la nuit lorsque la mer est calme et sereine : les vagues et le temps se déchaînent alors brusquement."
 date: 2024-10-14
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-07-umi-bozu/01.png
     alt: "Umi bōzu 1"

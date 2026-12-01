@@ -2,7 +2,7 @@
 title: "Tōfu kozō • とうふこぞう • Yōkainktober 12"
 description: "Qui veut du bon tōfu ? Mieux vaut éviter de manger celui de Tōfu Kozō, même s’il semble particulièrement appétissant : vous serez alors immédiatement recouvert de moisissure !"
 date: 2024-10-24
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-12-tofu-kozo/01.png
     alt: "Tōfu kozō 1"

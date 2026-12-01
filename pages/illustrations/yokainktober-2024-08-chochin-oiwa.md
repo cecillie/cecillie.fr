@@ -2,7 +2,7 @@
 title: "Chōchin Oiwa • ちょうちんおいわ • Yōkainktober 08"
 description: "Chōchin Oiwa est une lanterne possédée par l’esprit de Oiwa."
 date: 2024-10-16
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-08-chochin-oiwa/01.png
     alt: "Chōchin Oiwa 1"

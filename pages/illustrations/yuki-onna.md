@@ -2,7 +2,7 @@
 title: "Yuki Onna • ゆき女"
 description: "Yuki Onna, la femme des neiges, est un terrifiant yōkai qui apparaît les nuits de blizzard."
 date: 2025-03-13
-published: false
+draft: true
 images:
   - file: /images/illustrations/yuki-onna/01.png
     alt: "Yuki Onna 1"

@@ -2,7 +2,7 @@
 title: "Nurikabe • ぬりカベ • Yōkainktober 04"
 description: "Un de mes petits favoris : Nurikabe, dit “l’emmureur”. Nurikabe, c’est la force tranquille sous forme d’un grand bloc de pierre déprimé !"
 date: 2024-10-06
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-04-nurikabe/01.png
     alt: "Nurikabe 1"

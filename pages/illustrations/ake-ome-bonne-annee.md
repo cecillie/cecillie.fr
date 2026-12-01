@@ -2,7 +2,7 @@
 title: "Ake ome, bonne année ! • あけおめ"
 description: "Azuki Hakari, notre compteur de haricots rouges, revient pour vous souhaiter une belle nouvelle année !"
 date: 2025-01-01
-published: false
+draft: true
 images:
   - file: /images/illustrations/ake-ome-bonne-annee/01.jpg
     alt: "Ake ome, bonne année ! 1"

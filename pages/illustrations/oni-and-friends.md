@@ -2,7 +2,7 @@
 title: "Oni & friends • おにのともだち"
 description: "Attention pause kawaii ! Notre jeune oni 鬼 fait une petite pause dans sa légendaire colère pour passer un moment avec les yōkai les plus kawaii de la street : un jeune renard (子きつね kitsune) et un chat à la queue fendue (ねこまた nekomata) étrangement câlin."
 date: 2025-04-13
-published: false
+draft: true
 images:
   - file: /images/illustrations/oni-and-friends/01.png
     alt: "Oni & friends 1"

@@ -2,7 +2,7 @@
 title: "Yabaï ! • ヤバイ !"
 description: "Aujourd’hui, un post un peu particulier : je vous présente le Yōkai Yabaï, imaginé pour la team de l’asso YABAÏ @la.6t.a.tokyo !"
 date: 2025-11-08
-published: false
+draft: true
 images:
   - file: /images/illustrations/yabai/01.jpg
     alt: "Yabaï ! 1"

@@ -2,7 +2,7 @@
 title: "L’ema du petit nurikabe ! • 子ぬりカベの絵馬"
 description: "Je rêvais depuis longtemps de découvrir la ville natale de Shigeru Mizuki, l’auteur de génie de GeGeGe no Kitarō et tant d’autres mangas fabuleux qui occupent une place précieuse dans ma bibliothèque."
 date: 2025-07-22
-published: false
+draft: true
 images:
   - file: /images/illustrations/l-ema-du-petit-nurikabe/01.png
     alt: "L’ema du petit nurikabe ! 1"

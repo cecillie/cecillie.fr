@@ -2,7 +2,7 @@
 title: "L’enfant sauvage • やせいじ"
 description: "Petit aparté pour participer au DTIYS (draw this in your style) proposé par @charline_lemoal."
 date: 2025-03-16
-published: false
+draft: true
 images:
   - file: /images/illustrations/l-enfant-sauvage/01.png
     alt: "L’enfant sauvage 1"

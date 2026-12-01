@@ -2,7 +2,7 @@
 title: "Awa Odori • あわおどり"
 description: "Recherche de personnages pratiquant l’Awa Odori, la “danse des fous”."
 date: 2024-11-25
-published: false
+draft: true
 images:
   - file: /images/illustrations/awa-odori/01.png
     alt: "Awa Odori 1"

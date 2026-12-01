@@ -2,7 +2,7 @@
 title: "Le temple Daisen-ji • 大山寺"
 description: "Juillet, fin de journée au cœur du harassant et humide été japonais."
 date: 2025-08-28
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-temple-daisen-ji/01.png
     alt: "Le temple Daisen-ji 1"

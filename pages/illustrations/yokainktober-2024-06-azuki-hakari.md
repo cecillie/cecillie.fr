@@ -2,7 +2,7 @@
 title: "Azuki hakari • あずきはかり • Yōkainktober 06"
 description: "Poc … poc … poc… on reconnaît Azuki Hakari, le” compteur de haricot”, par le son rythmé qu’il émet lorsqu’il jette ses haricots rouges (“azuki”) dans le grenier des maisons."
 date: 2024-10-11
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-06-azuki-hakari/01.png
     alt: "Azuki hakari 1"

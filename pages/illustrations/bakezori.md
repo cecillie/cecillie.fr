@@ -2,7 +2,7 @@
 title: "Bakezōri • ばけぞうり"
 description: "“Karorin, kororin, kankororin ! Trois yeux, deux dents !” Une vieille sandale dotée de 2 bras, 2 jambes et d’un grand œil, chante en boucle ce refrain inquiétant."
 date: 2025-03-23
-published: false
+draft: true
 images:
   - file: /images/illustrations/bakezori/01.png
     alt: "Bakezōri 1"

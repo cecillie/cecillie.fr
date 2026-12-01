@@ -2,7 +2,7 @@
 title: "Kitsunebi • 子きつねたちは火とあそんでいる"
 description: "Deux renardeaux profitent du lourd sommeil du grand renard roux pour jouer, insouciants, avec des feux de renard, dit kitsunebi."
 date: 2025-03-09
-published: false
+draft: true
 images:
   - file: /images/illustrations/kitsunebi/01.png
     alt: "Kitsunebi 1"

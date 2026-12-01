@@ -2,7 +2,7 @@
 title: "Kappa • かっぱ • Yōkainktober 01"
 description: "C’est reparti pour un nouvel #Inktober, toujours sous le signe des yōkai !"
 date: 2025-10-01
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2025-01-kappa/01.png
     alt: "Kappa 1"

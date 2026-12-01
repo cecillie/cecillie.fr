@@ -2,7 +2,7 @@
 title: "Kirin • きりん • Yōkainktober 05"
 description: "On ne va pas parler de la bière, mais du légendaire Kirin, qui ne se montre qu’une fois tous les 1000 ans."
 date: 2024-10-09
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-05-kirin/01.png
     alt: "Kirin 1"

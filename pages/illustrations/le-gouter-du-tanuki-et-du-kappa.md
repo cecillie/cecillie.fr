@@ -2,7 +2,7 @@
 title: "Le goûter du tanuki et du kappa • タヌキとかっぱのおやつ"
 description: "Un jeune kappa et son ami tanuki bavardent en mangeant des dango et en sirotant du nihonshu."
 date: 2024-11-12
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-gouter-du-tanuki-et-du-kappa/01.png
     alt: "Le goûter du tanuki et du kappa 1"

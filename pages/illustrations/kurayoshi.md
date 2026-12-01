@@ -2,7 +2,7 @@
 title: "Kurayoshi • 倉吉市"
 description: "Immense coup de cœur pour cette jolie ville nichée entre mer et montagne."
 date: 2025-09-23
-published: false
+draft: true
 images:
   - file: /images/illustrations/kurayoshi/01.png
     alt: "Kurayoshi 1"

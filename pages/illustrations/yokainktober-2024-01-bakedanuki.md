@@ -2,7 +2,7 @@
 title: "Bakedanuki • ばけだぬき • Yōkainktober 01"
 description: "Assez procrastiné, cette année je me lance dans le défi du #inktober !"
 date: 2024-10-01
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-01-bakedanuki/01.png
     alt: "Bakedanuki 1"

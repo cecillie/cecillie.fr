@@ -2,7 +2,7 @@
 title: "Chōchin et Kara obake • 提灯お化けと傘おばけ"
 description: "Le yōkai parapluie est de retour, et cette fois-ci il est accompagné de homologue lanterne !"
 date: 2025-04-03
-published: false
+draft: true
 images:
   - file: /images/illustrations/chochin-et-kara-obake/01.png
     alt: "Chōchin et Kara obake 1"

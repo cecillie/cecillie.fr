@@ -2,7 +2,7 @@
 title: "Le rāmen du kappa • かっぱのラーメン"
 description: "Installé au comptoir d'un izakaya bien caché, notre jeune kappa savoure son bol de ramen (végan, bien sûr), agrémenté de quelques edamame bien vinaigrés."
 date: 2025-01-29
-published: false
+draft: true
 images:
   - file: /images/illustrations/le-ramen-du-kappa/01.png
     alt: "Le rāmen du kappa 1"

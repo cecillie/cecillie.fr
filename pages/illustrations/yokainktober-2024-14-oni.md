@@ -2,7 +2,7 @@
 title: "Oni • おに • Yōkainktober 14"
 description: "Démons féroces, porteurs de désastres, les Oni infligent des tortures indescriptibles aux humains les plus mauvais."
 date: 2024-10-29
-published: false
+draft: true
 images:
   - file: /images/illustrations/yokainktober-2024-14-oni/01.png
     alt: "Oni 1"
